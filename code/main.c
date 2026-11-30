@@ -4,9 +4,9 @@
 
 void printFile(const char *name, int is_dir) {
   if (is_dir) {
-    printf("%s\n", name);
+    printf("\033[1;34m%s\033[0m\n", name);
   } else {
-    printf("%s\n", name);
+    printf("\033[0;36m%s\033[0m\n", name);
   }
 }
 
